@@ -1,0 +1,19 @@
+{
+  "name": "systemmaster",
+  "version": "1.0.0",
+  "description": "System information, workspace management, and full‑system CRUD with confirmations.",
+  "main": "index.js",
+  "bin": {
+    "sysmaster": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "figlet": "^1.11.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
